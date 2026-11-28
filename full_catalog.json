@@ -432,42 +432,6 @@
     "selected": false
   },
   {
-    "messageId": 761,
-    "topicId": "21",
-    "title": "Sec 01",
-    "type": "Section",
-    "subjectId": 3,
-    "subjectName": "Operating Systems",
-    "originalFileName": "week 1 2026-2027.pptx",
-    "fileSize": 5392350,
-    "alreadyUploaded": true,
-    "selected": false
-  },
-  {
-    "messageId": 762,
-    "topicId": "21",
-    "title": "Sec 02",
-    "type": "Section",
-    "subjectId": 3,
-    "subjectName": "Operating Systems",
-    "originalFileName": "week 2 2026-2027.pptx",
-    "fileSize": 1576860,
-    "alreadyUploaded": true,
-    "selected": false
-  },
-  {
-    "messageId": 763,
-    "topicId": "21",
-    "title": "Sec 03",
-    "type": "Section",
-    "subjectId": 3,
-    "subjectName": "Operating Systems",
-    "originalFileName": "week 3 2026-2027.pptx",
-    "fileSize": 2844961,
-    "alreadyUploaded": true,
-    "selected": false
-  },
-  {
     "messageId": 107,
     "topicId": "14",
     "title": "Lec 01",
@@ -1184,6 +1148,42 @@
     "subjectName": "Computer Organization & Architecture",
     "originalFileName": "Arc & Org Esraa-Salah lab03.pdf",
     "fileSize": 537339,
+    "alreadyUploaded": true,
+    "selected": false
+  },
+  {
+    "messageId": 763,
+    "topicId": "21",
+    "title": "Sec 03",
+    "type": "Section",
+    "subjectId": 3,
+    "subjectName": "Operating Systems",
+    "originalFileName": "week 3 2026-2027.pptx",
+    "fileSize": 2844961,
+    "alreadyUploaded": true,
+    "selected": false
+  },
+  {
+    "messageId": 762,
+    "topicId": "21",
+    "title": "Sec 02",
+    "type": "Section",
+    "subjectId": 3,
+    "subjectName": "Operating Systems",
+    "originalFileName": "week 2 2026-2027.pptx",
+    "fileSize": 1576860,
+    "alreadyUploaded": true,
+    "selected": false
+  },
+  {
+    "messageId": 761,
+    "topicId": "21",
+    "title": "Sec 01",
+    "type": "Section",
+    "subjectId": 3,
+    "subjectName": "Operating Systems",
+    "originalFileName": "week 1 2026-2027.pptx",
+    "fileSize": 5392350,
     "alreadyUploaded": true,
     "selected": false
   },

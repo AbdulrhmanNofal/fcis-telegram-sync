@@ -492,6 +492,18 @@
     "selected": true
   },
   {
+    "messageId": 1527,
+    "topicId": "14",
+    "title": "Lec 07",
+    "type": "Lecture",
+    "subjectId": 2,
+    "subjectName": "Computer Organization & Architecture",
+    "originalFileName": "Arc & Org Lec07.pdf",
+    "fileSize": 3214422,
+    "alreadyUploaded": false,
+    "selected": true
+  },
+  {
     "messageId": 105,
     "topicId": "14",
     "title": "Sec 01",
@@ -644,6 +656,18 @@
     "subjectName": "Web Development",
     "originalFileName": "Web Programming_09.pdf",
     "fileSize": 550461,
+    "alreadyUploaded": false,
+    "selected": true
+  },
+  {
+    "messageId": 1522,
+    "topicId": "17",
+    "title": "Lec 10",
+    "type": "Lecture",
+    "subjectId": 4,
+    "subjectName": "Web Development",
+    "originalFileName": "Web Programming_10.pdf",
+    "fileSize": 1181761,
     "alreadyUploaded": false,
     "selected": true
   },

@@ -96,42 +96,6 @@
     "selected": true
   },
   {
-    "messageId": 91,
-    "topicId": "19",
-    "title": "Lec 01 (طالب 1)",
-    "type": "Lecture",
-    "subjectId": 5,
-    "subjectName": "Linear Algebra",
-    "originalFileName": "Linear Algebra lec 1 no1.pdf",
-    "fileSize": 4147566,
-    "alreadyUploaded": true,
-    "selected": false
-  },
-  {
-    "messageId": 92,
-    "topicId": "19",
-    "title": "Lec 01 (طالب 2)",
-    "type": "Lecture",
-    "subjectId": 5,
-    "subjectName": "Linear Algebra",
-    "originalFileName": "Linear Algebra lec 1 no2.pdf",
-    "fileSize": 1110684,
-    "alreadyUploaded": true,
-    "selected": false
-  },
-  {
-    "messageId": 303,
-    "topicId": "19",
-    "title": "Lec 02 (طالب 2)",
-    "type": "Lecture",
-    "subjectId": 5,
-    "subjectName": "Linear Algebra",
-    "originalFileName": "Linear Algebra lec 2 no2.pdf",
-    "fileSize": 2579243,
-    "alreadyUploaded": true,
-    "selected": false
-  },
-  {
     "messageId": 441,
     "topicId": "19",
     "title": "Lec 09 (طالب 3)",
@@ -224,30 +188,6 @@
     "subjectName": "Linear Algebra",
     "originalFileName": "Linear Algebra lec 2 stu3.pdf",
     "fileSize": 1580959,
-    "alreadyUploaded": true,
-    "selected": false
-  },
-  {
-    "messageId": 429,
-    "topicId": "19",
-    "title": "Sec 01",
-    "type": "Section",
-    "subjectId": 5,
-    "subjectName": "Linear Algebra",
-    "originalFileName": "Section 1 Mohamed Adel.pdf",
-    "fileSize": 728976,
-    "alreadyUploaded": true,
-    "selected": false
-  },
-  {
-    "messageId": 430,
-    "topicId": "19",
-    "title": "Sec 02",
-    "type": "Section",
-    "subjectId": 5,
-    "subjectName": "Linear Algebra",
-    "originalFileName": "Section 2 Mohamed Adel.pdf",
-    "fileSize": 619777,
     "alreadyUploaded": true,
     "selected": false
   },
@@ -1272,6 +1212,42 @@
     "selected": false
   },
   {
+    "messageId": 430,
+    "topicId": "19",
+    "title": "Sec 02",
+    "type": "Section",
+    "subjectId": 5,
+    "subjectName": "Linear Algebra",
+    "originalFileName": "Section 2 Mohamed Adel.pdf",
+    "fileSize": 619777,
+    "alreadyUploaded": true,
+    "selected": false
+  },
+  {
+    "messageId": 429,
+    "topicId": "19",
+    "title": "Sec 01",
+    "type": "Section",
+    "subjectId": 5,
+    "subjectName": "Linear Algebra",
+    "originalFileName": "Section 1 Mohamed Adel.pdf",
+    "fileSize": 728976,
+    "alreadyUploaded": true,
+    "selected": false
+  },
+  {
+    "messageId": 303,
+    "topicId": "19",
+    "title": "Lec 02 (طالب 2)",
+    "type": "Lecture",
+    "subjectId": 5,
+    "subjectName": "Linear Algebra",
+    "originalFileName": "Linear Algebra lec 2 no2.pdf",
+    "fileSize": 2579243,
+    "alreadyUploaded": true,
+    "selected": false
+  },
+  {
     "messageId": 115,
     "topicId": "21",
     "title": "Lec 02",
@@ -1304,6 +1280,30 @@
     "subjectName": "Computer Organization & Architecture",
     "originalFileName": "Arc & Org Lec01.pdf",
     "fileSize": 3341855,
+    "alreadyUploaded": true,
+    "selected": false
+  },
+  {
+    "messageId": 92,
+    "topicId": "19",
+    "title": "Lec 01 (طالب 2)",
+    "type": "Lecture",
+    "subjectId": 5,
+    "subjectName": "Linear Algebra",
+    "originalFileName": "Linear Algebra lec 1 no2.pdf",
+    "fileSize": 1110684,
+    "alreadyUploaded": true,
+    "selected": false
+  },
+  {
+    "messageId": 91,
+    "topicId": "19",
+    "title": "Lec 01 (طالب 1)",
+    "type": "Lecture",
+    "subjectId": 5,
+    "subjectName": "Linear Algebra",
+    "originalFileName": "Linear Algebra lec 1 no1.pdf",
+    "fileSize": 4147566,
     "alreadyUploaded": true,
     "selected": false
   }

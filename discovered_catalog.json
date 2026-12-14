@@ -540,6 +540,30 @@
     "selected": true
   },
   {
+    "messageId": 1483,
+    "topicId": "14",
+    "title": "Sec 05",
+    "type": "Section",
+    "subjectId": 2,
+    "subjectName": "Computer Organization & Architecture",
+    "originalFileName": "CoArch-lab05_Assembly_part02.pdf",
+    "fileSize": 459811,
+    "alreadyUploaded": false,
+    "selected": true
+  },
+  {
+    "messageId": 1485,
+    "topicId": "14",
+    "title": "Sec 06",
+    "type": "Section",
+    "subjectId": 2,
+    "subjectName": "Computer Organization & Architecture",
+    "originalFileName": "CoArch-lab06_Assembly_part03.pdf",
+    "fileSize": 635611,
+    "alreadyUploaded": false,
+    "selected": true
+  },
+  {
     "messageId": 111,
     "topicId": "17",
     "title": "Lec 01",
@@ -788,30 +812,6 @@
     "subjectName": "Operating Systems",
     "originalFileName": "Operating Systems CH09.pdf",
     "fileSize": 1502625,
-    "alreadyUploaded": false,
-    "selected": true
-  },
-  {
-    "messageId": 1485,
-    "topicId": "14",
-    "title": "Sec 06",
-    "type": "Section",
-    "subjectId": 2,
-    "subjectName": "Computer Organization & Architecture",
-    "originalFileName": "CoArch-lab06_Assembly_part03.pdf",
-    "fileSize": 635611,
-    "alreadyUploaded": false,
-    "selected": true
-  },
-  {
-    "messageId": 1483,
-    "topicId": "14",
-    "title": "Sec 05",
-    "type": "Section",
-    "subjectId": 2,
-    "subjectName": "Computer Organization & Architecture",
-    "originalFileName": "CoArch-lab05_Assembly_part02.pdf",
-    "fileSize": 459811,
     "alreadyUploaded": false,
     "selected": true
   },

@@ -103,7 +103,19 @@
     "subjectId": 5,
     "subjectName": "Linear Algebra",
     "originalFileName": "Linear Algebra Lec 9 stu4.pdf",
-    "fileSize": 1111190,
+    "fileSize": 1984556,
+    "alreadyUploaded": false,
+    "selected": true
+  },
+  {
+    "messageId": 1595,
+    "topicId": "19",
+    "title": "Lec 10 (طالب 4)",
+    "type": "Lecture",
+    "subjectId": 5,
+    "subjectName": "Linear Algebra",
+    "originalFileName": "Linear Algebra 10 & 11 stu4.pdf",
+    "fileSize": 1154894,
     "alreadyUploaded": false,
     "selected": true
   },

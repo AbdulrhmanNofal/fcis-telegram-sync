@@ -816,18 +816,6 @@
     "selected": false
   },
   {
-    "messageId": 1613,
-    "topicId": "14",
-    "title": "Lec 01",
-    "type": "Lecture",
-    "subjectId": 2,
-    "subjectName": "Computer Organization & Architecture",
-    "originalFileName": "Computer_Architecture_&_Organization_—_Lectures_01–07.pdf",
-    "fileSize": 8078401,
-    "alreadyUploaded": true,
-    "selected": false
-  },
-  {
     "messageId": 1606,
     "topicId": "14",
     "title": "Lec 03",

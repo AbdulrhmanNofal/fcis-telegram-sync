@@ -816,6 +816,30 @@
     "selected": false
   },
   {
+    "messageId": 1617,
+    "topicId": "14",
+    "title": "Lec 07 (طالب 1)",
+    "type": "Lecture",
+    "subjectId": 2,
+    "subjectName": "Computer Organization & Architecture",
+    "originalFileName": "Arc & Org Lec07 stu1.pdf",
+    "fileSize": 1211151,
+    "alreadyUploaded": false,
+    "selected": true
+  },
+  {
+    "messageId": 1616,
+    "topicId": "14",
+    "title": "Lec 06 (طالب 1)",
+    "type": "Lecture",
+    "subjectId": 2,
+    "subjectName": "Computer Organization & Architecture",
+    "originalFileName": "Arc & Org Lec06 stu1.pdf",
+    "fileSize": 976770,
+    "alreadyUploaded": false,
+    "selected": true
+  },
+  {
     "messageId": 1606,
     "topicId": "14",
     "title": "Lec 03",
